@@ -1,0 +1,1 @@
+Buat engine checkers (dam) terkuat dalam 4 KB Python untuk kompetisi tiny-checkers-01-run-20261201 di make.fun.
